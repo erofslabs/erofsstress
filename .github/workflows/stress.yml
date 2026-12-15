@@ -209,7 +209,7 @@ jobs:
       - name: Test with QEMU
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y qemu-system-x86 fuse
+          sudo apt-get install -y qemu-system-x86 fuse libfuse2
           sudo usermod -a -G kvm "${USER}"
           # Only configure kvm perms if kvm is available
           if [[ -e /dev/kvm ]]; then
